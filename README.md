@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="profile-banner.png" width="100%" alt="Chakri - Embedded Systems and AI">
+</p>
 Hi, I'm Vankudavath Chakri Naik 👋
 
 Electronics & Communication Engineering Student | Embedded Systems | IoT | AI
