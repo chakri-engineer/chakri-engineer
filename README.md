@@ -75,3 +75,4 @@ MVSR Engineering College, Hyderabad | 2023–2027
 ---
 
 Always learning, building and exploring new technologies.
+<img width="2172" height="724" alt="4d25878481138f5a618d98a081ae5b6841f5a3a6d8c17968577402a947b250f7" src="https://github.com/user-attachments/assets/9292a58f-37d0-4822-82f2-cfca2224ec88" />
