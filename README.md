@@ -1,16 +1,74 @@
-## Hi there 👋
+Hi, I'm Vankudavath Chakri Naik 👋
 
-<!--
-**chakri-engineer/chakri-engineer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electronics & Communication Engineering Student | Embedded Systems | IoT | AI
 
-Here are some ideas to get you started:
+I'm an Electronics and Communication Engineering student at MVSR Engineering College, Hyderabad, expected to graduate in 2027.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in building practical engineering solutions using embedded systems, microcontrollers, IoT, electronics, Python and computer vision. I enjoy learning by building projects and exploring how hardware and software work together.
+
+---
+
+🔧 Technical Skills
+
+- Programming: C fundamentals, Python
+- Embedded Systems: Arduino, ESP32, Microcontrollers
+- Electronics: Digital Electronics, Microprocessors, Sensor Interfacing, Hardware Prototyping
+- Communication & IoT: Bluetooth, LoRa, IoT
+- AI & Computer Vision: OpenCV, YOLO
+- Development Tools: Arduino IDE, VS Code, Google AI Studio, Antigravity
+- Web & Backend: React, Vite, FastAPI
+- Documentation: LaTeX
+
+---
+
+🚀 Projects
+
+1. Smart Call-Avoidance and Rider Monitoring System for Two-Wheeler Safety
+
+Ongoing Academic Project
+
+An engineering project focused on improving two-wheeler rider safety through embedded technology, sensor integration and intelligent monitoring. Work includes exploring ESP32-based control, camera-based monitoring and software integration.
+
+2. LoRa-Based IoT Weather Monitoring System
+
+Developed during an Embedded Systems with IoT internship. Explored LoRa wireless communication for environmental data monitoring and gained practical exposure to embedded hardware and wireless data transmission.
+
+3. Voice-Controlled LED System Using Arduino and Bluetooth
+
+Built a basic voice-controlled electronic system using Arduino and a Bluetooth module, demonstrating wireless communication and microcontroller-based output control.
+
+---
+
+💼 Internship Experience
+
+- Embedded Systems with IoT Intern — Pantech e Learning Pvt. Ltd. (May 2026)
+- Embedded System Developer — Virtual Internship — AICTE-Eduskills (July–September 2025)
+- Android Developer — Virtual Internship — AICTE-Eduskills (April–June 2025)
+
+---
+
+📜 Certifications & Training
+
+- Digital Electronics and Microprocessor — SWAYAM/NPTEL
+- Python Training — Spoken Tutorial, IIT Bombay
+- LaTeX Training — Spoken Tutorial, IIT Bombay
+- UAS / Drone Technology Bootcamp — C-DAC Hyderabad / SwaYaan
+
+---
+
+🎓 Education
+
+B.E. — Electronics and Communication Engineering
+
+MVSR Engineering College, Hyderabad | 2023–2027
+
+---
+
+🤝 Connect With Me
+
+- LinkedIn: "chakri-naik-vankudavath" (https://linkedin.com/in/chakri-naik-vankudavath)
+- Location: Hyderabad, India
+
+---
+
+Always learning, building and exploring new technologies.
